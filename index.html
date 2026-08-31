@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="AI Influencer Vault — AI creator production studio for characters, looks, scenes, audio-driven performances and model-ready video prompts.">
+<title>AI Influencer Vault — AI Creator Production Studio</title>
+<style>
+:root{--bg:#07070a;--panel:#101015;--panel2:#15151d;--line:#292834;--text:#f8f7fa;--muted:#aaa7b2;--a:#a855f7;--b:#ec4899;--ok:#9fe5bd;--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 78% -5%,#2a153d,transparent 32%),radial-gradient(circle at 8% 18%,#111d35,transparent 28%),var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.container{width:min(var(--max),calc(100% - 40px));margin:auto}
+nav{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #fff1}.logo{font-weight:850;letter-spacing:-.04em}.logo span{color:#c084fc}.links{display:flex;gap:27px;color:var(--muted);font-size:14px}.links a:hover{color:#fff}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:12px;border:1px solid var(--line);font-weight:750;font-size:14px;transition:.2s}.btn:hover{transform:translateY(-1px)}.primary{border:0;background:linear-gradient(135deg,var(--a),var(--b));box-shadow:0 12px 35px #a855f72e}
+.hero{text-align:center;padding:92px 0 70px}.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border:1px solid #3c2b4c;border-radius:999px;background:#160e1f;color:#d8b4fe;font-size:11px;font-weight:850;letter-spacing:.09em;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:#9fe5bd;box-shadow:0 0 12px #9fe5bd}
+h1{font-size:clamp(48px,7.8vw,86px);line-height:.96;letter-spacing:-.07em;max-width:950px;margin:25px auto 22px}.gradient{background:linear-gradient(135deg,#fff 15%,#d8b4fe 48%,#f9a8d4);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{max-width:760px;margin:auto;color:var(--muted);font-size:19px}.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.product-window{margin:65px auto 0;max-width:1040px;border:1px solid var(--line);border-radius:22px;background:#0c0c11;box-shadow:0 35px 110px #0009;overflow:hidden;text-align:left}.windowbar{height:45px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:7px;padding:0 16px}.circle{width:9px;height:9px;border-radius:50%;background:#36343e}.windowtitle{margin-left:8px;color:#817d89;font-size:12px}.windowbody{display:grid;grid-template-columns:180px 1fr;min-height:400px}.side{border-right:1px solid var(--line);padding:20px 12px}.side div{padding:10px 12px;border-radius:9px;color:#8f8a97;font-size:12px}.side .active{background:#1c1524;color:#d8b4fe}.screen{padding:25px}.screen-top{display:flex;justify-content:space-between;gap:15px}.fake-title{font-size:24px;font-weight:800}.pill{font-size:11px;border:1px solid #393440;border-radius:99px;padding:5px 9px;color:#aaa}.fake-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:12px;margin-top:22px}.fake-card{height:145px;border:1px solid #292733;border-radius:13px;background:linear-gradient(145deg,#1a1320,#11121a)}.fake-card.big{height:210px}
+section{padding:84px 0}.head{text-align:center;max-width:760px;margin:0 auto 40px}.head h2{font-size:42px;line-height:1.05;letter-spacing:-.05em;margin:0 0 12px}.head p{color:var(--muted);margin:0}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:#101015d9;border:1px solid var(--line);border-radius:18px;padding:25px}.icon{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:#1b1225;color:#d8b4fe;font-weight:850;margin-bottom:17px}.card h3{margin:0 0 7px;font-size:19px}.card p{color:var(--muted);margin:0;font-size:14px}
+.workflow{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}.step{padding:19px 10px;text-align:center;border:1px solid var(--line);border-radius:14px;background:#0f0f14;font-size:13px;font-weight:750}.step span{display:block;color:#817c89;font-weight:500;margin-top:5px}
+.download{display:grid;grid-template-columns:1.4fr 1fr;gap:18px}.download .card{display:flex;flex-direction:column;justify-content:space-between}.release{font-size:13px;color:var(--ok);font-weight:800}.download h3{font-size:25px;margin:8px 0}.download ul{padding-left:20px;color:var(--muted);font-size:14px}.download li{margin:5px 0}.notice{padding:14px 16px;border:1px solid #33283d;background:#160f1e;border-radius:12px;color:#bdb7c4;font-size:13px;margin-top:16px}
+.pricing{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.price{min-height:290px;display:flex;flex-direction:column}.badge{width:max-content;display:inline-block;font-size:10px;padding:4px 8px;border-radius:99px;background:#20152b;color:#d8b4fe;font-weight:850;letter-spacing:.05em}.price h3{margin:15px 0 0}.amount{font-size:31px;font-weight:850;margin:12px 0 7px}.price p{color:var(--muted);font-size:14px}.price .btn{margin-top:auto}
+.faq{max-width:820px;margin:auto}.faq details{border-bottom:1px solid var(--line);padding:18px 0}.faq summary{cursor:pointer;font-weight:750}.faq p{color:var(--muted);margin:10px 0 0}
+.cta{border:1px solid #3c2a4e;border-radius:24px;padding:58px;text-align:center;background:radial-gradient(circle at 50% 0,#a855f72e,transparent 58%),#101015}.cta h2{font-size:44px;letter-spacing:-.05em;margin:0 0 12px}.cta p{max-width:650px;color:var(--muted);margin:0 auto 25px}footer{border-top:1px solid var(--line);padding:30px 0;color:#85818c;font-size:13px}
+@media(max-width:900px){.features{grid-template-columns:repeat(2,1fr)}.pricing{grid-template-columns:repeat(2,1fr)}.workflow{grid-template-columns:repeat(3,1fr)}.download{grid-template-columns:1fr}}
+@media(max-width:600px){.container{width:calc(100% - 24px)}.links{display:none}.hero{padding-top:65px}.hero p{font-size:17px}.features,.pricing{grid-template-columns:1fr}.workflow{grid-template-columns:repeat(2,1fr)}section{padding:62px 0}.windowbody{grid-template-columns:1fr}.side{display:none}.fake-grid{grid-template-columns:1fr 1fr}.fake-card.big{height:150px}.cta{padding:40px 20px}.cta h2,.head h2{font-size:34px}}
+</style>
+</head>
+<body>
+<header><div class="container"><nav>
+<a class="logo" href="#">AI <span>Influencer</span> Vault</a>
+<div class="links"><a href="#features">Features</a><a href="#workflow">Workflow</a><a href="#download">Beta</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
+<a class="btn primary" href="#download">Try V1.002</a>
+</nav></div></header>
+
+<main>
+<section class="hero"><div class="container">
+<div class="eyebrow"><i class="dot"></i> V1.002 · Closed Beta</div>
+<h1>Your AI creator.<br><span class="gradient">Your production vault.</span></h1>
+<p>Build consistent characters, save reusable Looks, turn images and audio into structured prompts, and direct complete video scenes for modern AI generation workflows.</p>
+<div class="actions"><a class="btn primary" href="#download">Get the V1.002 Beta</a><a class="btn" href="#pricing">See future plans</a></div>
+<div class="product-window" aria-label="AI Influencer Vault preview">
+<div class="windowbar"><i class="circle"></i><i class="circle"></i><i class="circle"></i><span class="windowtitle">AI Influencer Vault · Studio</span></div>
+<div class="windowbody"><aside class="side"><div class="active">Studio</div><div>Characters</div><div>Looks</div><div>Prompt Studio</div><div>Audio → Prompt</div><div>Director</div></aside>
+<div class="screen"><div class="screen-top"><div><div class="fake-title">Creator Studio</div><span class="pill">V1.002</span></div><span class="pill">SFW / NSFW</span></div><div class="fake-grid"><div class="fake-card big"></div><div class="fake-card"></div><div class="fake-card"></div><div class="fake-card"></div><div class="fake-card"></div><div class="fake-card"></div></div></div></div>
+</div>
+</div></section>
+
+<section id="features"><div class="container"><div class="head"><h2>Everything stays connected.</h2><p>Build once, reuse everywhere. Keep identity and production direction consistent while changing the parts of a scene that need to change.</p></div>
+<div class="features">
+<div class="card"><div class="icon">01</div><h3>Characters & Looks</h3><p>Save consistent creator identities and reusable Looks for repeatable visual production.</p></div>
+<div class="card"><div class="icon">02</div><h3>Prompt Studio</h3><p>Build structured image and scene prompts with reusable production details instead of starting from zero.</p></div>
+<div class="card"><div class="icon">03</div><h3>Image → Prompt</h3><p>Upload a reference, review the analysis, and carry useful environment and character information into your scene.</p></div>
+<div class="card"><div class="icon">04</div><h3>Audio → Prompt</h3><p>Use an audio recording and verbatim transcript to split a performance into generation-ready shots.</p></div>
+<div class="card"><div class="icon">05</div><h3>Video Director</h3><p>Control action beats, camera segments, dialogue, continuity and multi-shot sequences.</p></div>
+<div class="card"><div class="icon">06</div><h3>LTX-2.5 + MiniMax H3</h3><p>Format prompts specifically for your chosen video model while keeping the underlying scene intact.</p></div>
+</div></div></section>
+
+<section id="workflow"><div class="container"><div class="head"><h2>One production pipeline.</h2><p>From a creator identity to a model-ready generation package.</p></div>
+<div class="workflow"><div class="step">Character<span>Identity</span></div><div class="step">Look<span>Style</span></div><div class="step">Scene<span>Environment</span></div><div class="step">Audio<span>Performance</span></div><div class="step">Director<span>Shots</span></div><div class="step">Generate<span>LTX / H3</span></div></div></div></section>
+
+<section id="download"><div class="container"><div class="head"><h2>V1.002 closed beta.</h2><p>Try the current Windows build while we're collecting creator feedback.</p></div>
+<div class="download"><div class="card"><div><div class="release">● TESTER RELEASE · VERIFIED</div><h3>AI Influencer Vault V1.002</h3><p>Standalone Windows installer. No Node.js, npm or Command Prompt required.</p><ul><li>Double-click installer and launch normally</li><li>24-hour tester licence system</li><li>Character, Looks and Studio workflows</li><li>Audio → Prompt</li><li>LTX-2.5 and MiniMax H3 prompt formatting</li><li>SFW and NSFW creator workflows</li></ul></div><a class="btn primary" href="#" onclick="alert('Tester downloads are currently invite-only. Contact the developer for a unique 24-hour key.');return false">Request beta access</a></div>
+<div class="card"><span class="badge">HOW ACCESS WORKS</span><h3>Simple tester access</h3><p>Beta testers receive the Windows installer and an individual activation key.</p><div class="notice">Your 24-hour period begins when your unique key is activated. Tester keys are invite-only.</div><div class="actions" style="justify-content:flex-start"><a class="btn" href="#faq">Read the FAQ</a></div></div></div>
+</div></section>
+
+<section id="pricing"><div class="container"><div class="head"><h2>Commercial plans — coming after beta.</h2><p>We're validating the product with creators first. Final pricing and checkout will be announced after testing and payment-provider approval.</p></div>
+<div class="pricing">
+<div class="card price"><span class="badge">FREE BETA</span><h3>24-Hour Trial</h3><div class="amount">Free</div><p>Invite-only access to test the current Vault experience.</p><a class="btn" href="#download">Request access</a></div>
+<div class="card price"><span class="badge">COMING SOON</span><h3>Creator Monthly</h3><div class="amount">TBA</div><p>Monthly access for creators using the Vault as part of their workflow.</p><a class="btn" href="#contact">Join waitlist</a></div>
+<div class="card price"><span class="badge">COMING SOON</span><h3>Creator Annual</h3><div class="amount">TBA</div><p>Annual access with planned savings compared with monthly billing.</p><a class="btn" href="#contact">Join waitlist</a></div>
+<div class="card price"><span class="badge">FUTURE</span><h3>Pro / Studio</h3><div class="amount">TBA</div><p>A future advanced tier for larger creator production workflows.</p><a class="btn" href="#contact">Join waitlist</a></div>
+</div></div></section>
+
+<section id="faq"><div class="container"><div class="head"><h2>FAQ</h2></div><div class="faq">
+<details><summary>Do testers need Node.js or Command Prompt?</summary><p>No. The packaged Windows tester is designed to install and launch like normal desktop software.</p></details>
+<details><summary>What is included in V1.002?</summary><p>Characters, Looks, Studio, Prompt Studio, Image → Prompt, Audio → Prompt, Video Director, LTX-2.5 and MiniMax H3 formatting, SFW/NSFW workflows and the tester licence system.</p></details>
+<details><summary>Does Audio → Prompt automatically transcribe audio?</summary><p>Not in V1.002. The application reads the audio duration and uses a transcript supplied or edited by the user.</p></details>
+<details><summary>How does the beta licence work?</summary><p>Each invited tester receives a unique key. The 24-hour period starts when that key is activated.</p></details>
+<details><summary>When can I buy AI Influencer Vault?</summary><p>Commercial plans are being prepared during the closed beta. Pricing and checkout will be announced after testing and payment-provider approval.</p></details>
+</div></div></section>
+
+<section id="contact"><div class="container"><div class="cta"><h2>Help shape the next release.</h2><p>We're building AI Influencer Vault around real creator workflows. Test V1.002 and tell us what should become part of the next version.</p><a class="btn primary" href="mailto:YOUR-EMAIL-HERE?subject=AI%20Influencer%20Vault%20Beta">Contact for beta access</a></div></div></section>
+</main>
+<footer><div class="container">© 2026 AI Influencer Vault · V1.002 Closed Beta · Commercial plans coming soon</div></footer>
+</body></html>
